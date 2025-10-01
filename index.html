@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>VAT Calculator 25,5 %</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 40px;
+    }
+    .container {
+      max-width: 300px;
+      padding: 15px;
+      border: 1px solid #ccc;
+      border-radius: 8px;
+    }
+    input[type="number"] {
+      width: 100px;
+      padding: 5px;
+      margin-right: 5px;
+    }
+    button {
+      padding: 6px 12px;
+      cursor: pointer;
+    }
+    .result {
+      margin-top: 10px;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h3>VAT Calculator 25,5 %</h3>
+    <label>Amount: 
+      <input type="number" id="amount" value="100">
+    </label>
+    <button onclick="calculateVAT()">Calculate</button>
+    
+    <div class="result">
+      <p id="vat">VAT: </p>
+      <p id="total">Total: </p>
+    </div>
+  </div>
+
+  <!-- Linkitetään ulkoinen JS-tiedosto -->
+  <script src="js/functions.js"></script>
+</body>
+</html>

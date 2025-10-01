@@ -1,0 +1,13 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/Azure/azure-dev/main/schemas/v1.0/azure.yaml.json
+
+name: vat-calc
+metadata: 
+  template: vanilla-js
+services:
+  web:
+    project: .
+    language: js
+    host: appservice
+    resourcename: vanillajs-app-mojala-ex10
+    docker:
+      enabled:
